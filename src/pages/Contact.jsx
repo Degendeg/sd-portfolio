@@ -2,10 +2,12 @@ import { useForm, ValidationError } from '@formspree/react'
 import SectionTitle from '../components/SectionTitle'
 
 const Contact = () => {
-    const [state, handleSubmit, reset] = useForm('moqglkbl')
+    const [state, handleSubmit, reset] = useForm(import.meta.env.VITE_FORM_KEY)
+
+    console.log(import.meta.env.VITE_FORM_KEY)
 
     const inputStyles =
-        'w-full rounded-lg border border-base-300 bg-base-100 px-4 py-3 text-base-content placeholder:text-base-content/40 transition-all duration-200 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/15'
+        'w-full rounded-lg border border-base-300 bg-[color-mix(in_oklab,var(--color-base-100,oklch(var(--b1)))_92%,var(--color-base-content,oklch(var(--bc)))_8%)] px-4 py-3 text-base-content placeholder:text-base-content/40 transition-all duration-200 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/15'
 
     const labelStyles = 'mb-2 block text-sm font-medium text-base-content/80'
 
@@ -13,7 +15,7 @@ const Contact = () => {
         <section className="mx-auto w-full max-w-6xl space-y-8 px-4 py-4">
             <SectionTitle title="Contact me" />
 
-            <div className="mx-auto max-w-2xl rounded-2xl border border-base-300 bg-base-100 p-6 shadow-sm sm:p-8">
+            <div className="mx-auto max-w-2xl rounded-2xl border border-base-300 bg-base-200 p-6 shadow-sm sm:p-8">
                 {!state.succeeded ? (
                     <>
                         <div className="mb-8 space-y-2">

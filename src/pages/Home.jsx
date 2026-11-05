@@ -23,7 +23,7 @@ const Home = () => {
     return (
         <div className="flex items-center justify-center px-4 py-4">
             <section className="w-full max-w-2xl space-y-6 text-center">
-                <div className="relative mx-auto size-48 overflow-hidden rounded-full shadow-[0_0_15px_5px_rgba(147,197,253,0.6)] ring-4 ring-gray-500/60 transition-all duration-300 hover:shadow-[0_0_20px_8px_rgba(147,197,253,0.9)] hover:ring-gray-500 sm:size-64 md:size-80">
+                <div className="relative mx-auto overflow-hidden rounded-full shadow-[0_0_15px_5px_rgba(147,197,253,0.6)] ring-4 ring-gray-500/60 transition-all duration-300 hover:shadow-[0_0_20px_8px_rgba(147,197,253,0.9)] hover:ring-gray-500 size-40 md:size-64">
                     <img
                         src={avatar}
                         alt="Portrait of Sebastian Degerman"
@@ -31,7 +31,7 @@ const Home = () => {
                     />
                 </div>
 
-                <h1 className="text-3xl font-medium">
+                <h1 className="text-2xl font-medium">
                     My name is Sebastian Degerman
                 </h1>
 
@@ -50,7 +50,7 @@ const Home = () => {
                     />
                 </p>
 
-                <div className="space-y-4 text-base leading-relaxed text-base-content/70">
+                <div className="mx-auto max-w-prose space-y-2 pl-6 text-left text-sm sm:text-base leading-relaxed text-base-content/70">
                     <p>
                         I am {getAge('1989-10-12')} years old and currently work
                         as a consultant at Consid, focusing primarily on
@@ -87,14 +87,12 @@ const Home = () => {
                     </p>
                 </div>
 
-                <div className="pt-2">
-                    <Link
-                        to="/repos"
-                        className="inline-flex items-center text-md underline underline-offset-4 animate-pulse"
-                    >
-                        Look at my repositories
-                    </Link>
-                </div>
+                <Link
+                    to="/repos"
+                    className="inline-flex items-center text-md underline underline-offset-4 animate-pulse pb-4 md:pb-0 md:pt-1"
+                >
+                    Look at my repositories
+                </Link>
             </section>
         </div>
     )

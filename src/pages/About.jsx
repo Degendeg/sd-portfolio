@@ -56,7 +56,7 @@ const About = () => {
                     return (
                         <article
                             key={header}
-                            className={`rounded-2xl border border-base-300 bg-base-100 p-6 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md ${isCat ? 'md:col-span-2' : ''
+                            className={`rounded-2xl border border-base-300 bg-base-200 p-6 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md ${isCat ? 'md:col-span-2' : ''
                                 }`}
                         >
                             <div
